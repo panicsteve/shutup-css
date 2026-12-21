@@ -1006,11 +1006,11 @@ body [class*=vuukle i],
 /* X
  * --------------------------------------------------------- */
 
-/* x.com replies, signed in */
+/* x.com replies, older interface */
 [data-testid="cellInnerDiv"]:has(article[data-testid="tweet"][tabindex="-1"]) ~ [data-testid="cellInnerDiv"],
 
-/* x.com replies, signed out */
-main li:has([data-navigation-stop]:not([data-href]) > article) ~ li:has([role="article"][data-href]),
+/* x.com replies, newer interface (signed out, and some signed-in accounts) */
+li:has([data-navigation-stop]:not([data-href]) > article) ~ li:has([role="article"][data-href]),
 
 
 /* Y
